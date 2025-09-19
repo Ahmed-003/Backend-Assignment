@@ -1,0 +1,1 @@
+export const BASE_URI = 'https://mongo-todo-mu.vercel.app/'
